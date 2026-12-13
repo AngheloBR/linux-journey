@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# Evaluación local. No ejecuta la entrada del alumno ni guarda respuestas.
+set -eu
+if [[ $# != 1 || ! ${1:-} =~ ^[0-3]$ ]]; then
+    echo 'Uso desde la raíz del curso: bash lab/evaluar.sh NIVEL (0, 1, 2 o 3)'
+    exit 2
+fi
+nivel=$1
+puntos=0
+n=0
+pregunta() {
+    local letra
+    n=$((n+1))
+    printf '\n%d/3 · %s\n a) %s\n b) %s\n c) %s\n' "$n" "$1" "$2" "$3" "$4"
+    while true; do
+        printf 'Elige a, b, c o q para salir > '
+        if ! IFS= read -r letra; then echo 'Prueba interrumpida.'; exit 1; fi
+        letra=${letra,,}
+        case $letra in
+            q) echo 'Prueba cancelada.'; exit 0 ;;
+            a|b|c) break ;;
+            *) echo 'Prueba con una sola letra.' ;;
+        esac
+    done
+    if [[ $letra == "$5" ]]; then
+        puntos=$((puntos+1))
+        echo '¡Correcto!'
+    else
+        printf 'Respuesta correcta: %s.\n' "$5"
+    fi
+    printf '%s\n' "$6"
+}
+case $nivel in
+    0)
+        pregunta 'Tras reiniciar ves otra vez el selector de idioma del instalador. ¿Qué revisas primero?' 'La prioridad de arranque y la ISO' 'La versión de Bash' 'El nombre de usuario' a 'Comprueba si la VM arrancó desde el lector virtual. Reinstalar podría sobrescribir el sistema ya instalado.'
+        pregunta 'El instalador ofrece dos discos y esperabas uno. ¿Cómo sigues?' 'Elijo el más grande' 'Elijo el primero' 'Retrocedo y reviso la configuración de la VM' c 'Antes de escribir necesitas identificar el destino sin dudas.'
+        pregunta 'Tras abrir otra terminal falta la variable carpeta. ¿Qué demuestra eso?' 'El disco fue borrado' 'Esta sesión no tiene ese valor' 'Falló la descarga' b 'La dirección guardada en una variable puede desaparecer aunque el archivo siga en su sitio.'
+        ;;
+    1)
+        pregunta 'Dos nombres tienen el mismo inodo en el mismo directorio. Modificas uno escribiendo al final. ¿Qué verá el otro?' 'El texto anterior' 'También la línea nueva' 'Un error de DNS' b 'Ambos nombres hacen referencia al mismo archivo. Añadir al final conserva el inodo.'
+        pregunta 'Renombras el destino de un enlace simbólico y el enlace deja de abrir. ¿Qué muestra readlink?' 'El texto del archivo' 'La nueva dirección por arte de magia' 'La ruta guardada en el enlace' c 'El enlace conserva la ruta original hasta que lo cambies.'
+        pregunta 'GNU grep devuelve 2 mientras imprime varias coincidencias. ¿Entregas el resultado como completo?' 'No, reviso los errores y los archivos leídos' 'Sí, porque hay coincidencias' 'Sí, porque 2 cuenta resultados' a 'Puede haber leído solo una parte de los archivos. Separa los diagnósticos con 2> y comprueba el estado.'
+        ;;
+    2)
+        pregunta 'APT enumera seis dependencias y la simulación no propone instalar ninguna. ¿Qué comprobarías?' 'Si falta DNS' 'Si ya están satisfechas' 'Si debo quitar las seis' b 'Una relación de dependencia puede estar satisfecha por paquetes ya instalados.'
+        pregunta 'En un plan simulado aparece Remv editor. ¿Qué significa?' 'Se propone retirar editor' 'Ya se eliminó editor' 'Solo cambia una etiqueta' a 'El plan todavía no se aplicó. Investiga quién necesita ese paquete antes de actuar.'
+        pregunta 'Una tarea breve terminó con estado 0 y no sigue activa. ¿Qué concluyes?' 'El sistema se apagó' 'Siempre hay que reiniciarla' 'Es compatible con una tarea que ya terminó bien' c 'Contrasta el código de salida con el propósito de la tarea y revisa el resultado que debía producir.'
+        ;;
+    3)
+        pregunta 'Coinciden rutas /0, /16 y /24 en una tabla normal. ¿Qué prefijo tiene prioridad?' /0 /16 /24 c 'El prefijo más largo describe el destino con más precisión en este caso.'
+        pregunta 'Una VM responde con HTTP 404. ¿Qué has demostrado?' 'Un servidor HTTP contestó a la petición' 'El proceso estaba apagado' 'El navegador perdió la red' a 'Revisa la ruta solicitada y el contenido servido antes de investigar conectividad.'
+        pregunta 'La página solo escucha en 127.0.0.1 de la VM. ¿Dónde la pruebas sin modificar la red?' 'En el móvil' 'Dentro de esa VM' 'En cualquier otra VM' b 'Cada máquina tiene su propio retorno local.'
+        ;;
+esac
+printf '\nNivel %s · %d/3\n' "$nivel" "$puntos"
+if (( puntos == 3 )); then
+    echo 'Teoría completada. Comprueba también las dos entregas en tu VM.'
+else
+    printf 'Repasa los talleres %02d y %02d antes del siguiente intento.\n' "$((2*nivel+1))" "$((2*nivel+2))"
+fi

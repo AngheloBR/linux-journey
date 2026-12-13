@@ -8,6 +8,19 @@
 
 Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Empieza con una cuenta normal. Si solo tienes una laptop, una máquina virtual es suficiente. [La guía de preparación](PREPARAR.md) te acompaña desde la primera sesión.
 
+## Ruta práctica · Niveles 0 a 3
+
+**[Abrir los ocho talleres](talleres/README.md)** · [Evaluaciones en español](talleres/examen.md) · [Registrar avances](talleres/progreso.md)
+
+| Después de | Laboratorio | Segunda prueba |
+|---|---|---|
+| Clase 01 | [Instalar Debian](talleres/01.md) | [Comprobar qué sobrevive al reinicio](talleres/02.md) |
+| Clase 05 | [Enlaces e inodos](talleres/03.md) | [Separar errores de resultados](talleres/04.md) |
+| Clase 08 | [Comparar planes de APT](talleres/05.md) | [Investigar un servicio fallido](talleres/06.md) |
+| Clase 10 | [Elegir la ruta más específica](talleres/07.md) | [Servir una página en la VM](talleres/08.md) |
+
+Si ya descargaste la rama masterclass, abre la carpeta principal y prueba `bash lab/evaluar.sh 0`. Para los siguientes niveles cambia el 0 por 1, 2 o 3.
+
 ## Cómo estudiar
 
 1. Abre una clase y predice qué va a pasar antes de escribir.

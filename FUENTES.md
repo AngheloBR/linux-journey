@@ -13,3 +13,10 @@ Los ejemplos se escribieron para esta edición. Para resolver diferencias, consu
 | 11–12 | `man findmnt` · `man df` · [journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) |
 | 13–15 | `man acl` · [OpenSSH](https://man.openbsd.org/ssh) · [Ubuntu Server y SSH](https://documentation.ubuntu.com/server/how-to/security/openssh-server/) · [Cortafuegos en Ubuntu](https://documentation.ubuntu.com/server/how-to/security/firewalls/) |
 | 16–18 | `man 5 crontab` · `man systemd.timer` · [GNU tar](https://www.gnu.org/software/tar/manual/) |
+
+## Para los talleres de los niveles 0 a 3
+
+- [Componentes del instalador oficial de Debian](https://www.debian.org/releases/stable/amd64/ch06s03.en.html)
+- [Enlaces con ln](https://manpages.debian.org/trixie/coreutils/ln.1.en.html) y [estados de salida de GNU grep](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html)
+- [Unidades temporales con systemd-run](https://manpages.debian.org/trixie/systemd/systemd-run.1.en.html)
+- [Rutas con ip route](https://manpages.debian.org/trixie/iproute2/ip-route.8.en.html) y [servidor HTTP de prueba](https://docs.python.org/3/library/http.server.html)
