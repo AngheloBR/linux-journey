@@ -26,3 +26,7 @@ Los ejemplos se escribieron para esta edición. Para resolver diferencias, consu
 - [Administración de unidades con systemctl](https://manpages.debian.org/trixie/systemd/systemctl.1.en.html) · [Entorno de ejecución](https://manpages.debian.org/trixie/systemd/systemd.exec.5.en.html)
 - [GNU du y tamaño aparente](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html) · `man findmnt`
 - [Simulaciones con APT](https://manpages.debian.org/trixie/apt/apt-get.8.en.html) · [Comprobación de huellas con SHA256](https://manpages.debian.org/trixie/coreutils/sha256sum.1.en.html)
+
+## Para los niveles 6 y 7
+
+- [Redes virtuales de libvirt](https://libvirt.org/formatnetwork.html) · [Servidor HTTP de Python](https://docs.python.org/3/library/http.server.html) · [Manual de curl](https://curl.se/docs/manpage.html)

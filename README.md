@@ -2,15 +2,15 @@
 
 ![Linux Journey. Practica en una terminal Debian o Ubuntu y entrega tu primer informe de servidor.](arte/00.svg)
 
-**[Empezar por la primera clase](clases/01.md)** · [Preparar mi VM](PREPARAR.md) · [Entrenar con archivos reales](lab/README.md) · [Proyecto final](clases/18.md)
+**[Empezar por la primera clase](clases/01.md)** · [Preparar mi VM](PREPARAR.md) · [Entrenar con archivos reales](lab/README.md) · [Proyecto final](talleres/15.md)
 
 ¿Por qué puedo ver una carpeta y aun así no puedo entrar? ¿Tengo el programa instalado o solo aparece en el catálogo? En este curso vas a responder preguntas como estas mirando las pruebas que deja tu propio servidor.
 
 Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Empieza con una cuenta normal. Si solo tienes una laptop, una máquina virtual es suficiente. [La guía de preparación](PREPARAR.md) te acompaña desde la primera sesión.
 
-## Ruta práctica · Niveles 0 a 5
+## Ruta práctica · Niveles 0 a 7
 
-**[Abrir los doce talleres](talleres/README.md)** · [Evaluaciones en español](talleres/examen.md) · [Registrar avances](talleres/progreso.md)
+**[Abrir los dieciséis talleres](talleres/README.md)** · [Evaluaciones en español](talleres/examen.md) · [Registrar avances](talleres/progreso.md)
 
 | Después de | Laboratorio | Segunda prueba |
 |---|---|---|
@@ -20,8 +20,10 @@ Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Em
 | Clase 10 | [Elegir la ruta más específica](talleres/07.md) | [Servir una página en la VM](talleres/08.md) |
 | Clase 12 | [Servicio de usuario](talleres/09.md) | [Espacio y volumen de datos](talleres/10.md) |
 | Clase 17 | [Revisión antes de actualizar](talleres/11.md) | [Restauración verificada](talleres/12.md) |
+| Diagnóstico | [Página equivocada](talleres/13.md) | [Dos fallos de permisos](talleres/14.md) |
+| Clase 18 | [Dos VM en red](talleres/15.md) | [Recuperación y entrega](talleres/16.md) |
 
-Si ya descargaste la rama `main`, abre la carpeta principal y prueba `bash lab/evaluar.sh 0`. Para los siguientes niveles cambia el 0 por 1, 2, 3, 4 o 5.
+Si ya descargaste la rama `main`, abre la carpeta principal y prueba `bash lab/evaluar.sh 0`. Para los siguientes niveles cambia el 0 por 1, 2, 3, 4, 5, 6 o 7.
 
 ## Cómo estudiar
 
@@ -65,6 +67,10 @@ Los gráficos SVG funcionan también como imágenes fijas. Cada lección incluye
 - [17 · Recupera tu cuaderno](clases/17.md) — La prueba de una copia es recuperar y comparar los datos.
 
 ### Proyecto de cierre
+
+[Resolver incidencias](talleres/13.md) · [Conectar dos VM](talleres/15.md) · [Acta de entrega](PROYECTO.md)
+
+Puedes ensayar el servicio en una sola máquina. Para completar la prueba de red necesitas dos VM en una red aislada.
 
 - [18 · Entrega el servidor](clases/18.md) — Otra persona debe poder repetir tus comprobaciones.
 

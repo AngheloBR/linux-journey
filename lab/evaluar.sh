@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Evaluación local. No ejecuta la entrada del alumno ni guarda respuestas.
 set -eu
-if [[ $# != 1 || ! ${1:-} =~ ^[0-5]$ ]]; then
-    echo 'Uso desde la raíz del curso: bash lab/evaluar.sh NIVEL (0, 1, 2, 3, 4 o 5)'
+if [[ $# != 1 || ! ${1:-} =~ ^[0-7]$ ]]; then
+    echo 'Uso desde la raíz del curso: bash lab/evaluar.sh NIVEL (0, 1, 2, 3, 4, 5, 6 o 7)'
     exit 2
 fi
 nivel=$1
@@ -60,6 +60,16 @@ case $nivel in
         pregunta 'La carpeta es 700 y la nota 640. ¿Puede otra cuenta ordinaria del grupo atravesar esa carpeta sin permisos adicionales?' 'Sí, porque el archivo tiene lectura de grupo' 'No, le falta acceso de recorrido al directorio' 'Sí, si conoce el nombre' b 'El acceso por una ruta requiere poder atravesar cada directorio.'
         pregunta 'La simulación de APT no propone cambios y desconoces la antigüedad del catálogo. ¿Qué registras?' 'Todo está actualizado con certeza' 'El sistema se actualizó solo' 'El plan local está vacío y queda revisar la vigencia del catálogo' c 'La simulación usa información local y no aplica actualizaciones.'
         pregunta 'Recuperaste un archivo de ayer mientras el sitio actual sigue en uso. ¿Qué haces antes de reemplazarlo?' 'Verifico la copia aparte y conservo la versión actual' 'Sobrescribo el sitio inmediatamente' 'Cambio la referencia para que coincida' a 'Conserva la posibilidad de volver atrás y verifica tanto la integridad como la versión solicitada.'
+        ;;
+    6)
+        pregunta 'El servidor devuelve HTTP 200 con la frase de ayer. ¿Qué comprobarías primero?' 'La memoria swap' 'El directorio servido y el archivo solicitado' 'La contraseña de la cuenta' b 'Una respuesta válida puede proceder de otra versión. Contrasta la ruta con el archivo esperado.'
+        pregunta 'Ya lees la entrada de una copia pero la carpeta de destino pertenece a tu cuenta y tiene modo 500. ¿Qué falta para crear el informe?' 'Escritura para el dueño del directorio' 'Lectura para todo el mundo' 'Permiso de ejecución en la nota' a '500 da lectura y recorrido. En el caso del taller, 700 añade escritura al dueño.'
+        pregunta 'El primer error de una tarea cambió al corregir la entrada. ¿Cuándo cerrarías la incidencia?' 'En cuanto desaparezca el primer mensaje' 'Cuando se pueda abrir la terminal' 'Después de repetir la tarea y verificar el resultado' c 'Una tarea puede fallar por más de una causa. Comprueba su efecto final.'
+        ;;
+    7)
+        pregunta 'Desde Lector, ¿cómo pides la página de Aula en dos VM separadas?' 'Con el retorno local de Lector' 'Con el nombre del archivo en la laptop' 'Con la dirección de laboratorio de Aula y el puerto de la prueba' c 'El retorno local de Lector solo alcanza a Lector. Confirma también la petición en el registro de Aula.'
+        pregunta '¿Qué evidencia confirma mejor la recuperación después del cambio?' 'Lector recibe el mensaje esperado desde Aula' 'La reserva existe' 'El servidor tiene un proceso en ejecución' a 'Comprobar desde el cliente pone a prueba el trayecto y el contenido.'
+        pregunta 'La reserva está fuera del directorio publicado pero en el mismo disco. ¿Qué falta cubrir?' 'El nombre del servidor' 'La pérdida de la máquina completa' 'La longitud del mensaje' b 'Para esa pérdida necesitas una copia independiente y una prueba de recuperación.'
         ;;
 esac
 printf '\nNivel %s · %d/3\n' "$nivel" "$puntos"

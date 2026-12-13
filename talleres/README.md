@@ -1,8 +1,8 @@
-# Ruta práctica · Seis niveles de ocho
+# Ruta práctica · Ocho niveles
 
 [Mapa general](../README.md) · [Evaluación desde la terminal](../lab/evaluar.sh)
 
-La meta de esta etapa es poder instalar una VM, trabajar con archivos, interpretar un cambio del sistema, servir una página local y verificar una recuperación. El 75 % cuenta niveles con talleres y evaluación. Los niveles tienen distinta dificultad. El porcentaje no mide horas ni certifica dominio.
+La meta de esta etapa es poder instalar una VM, trabajar con archivos, interpretar un cambio del sistema, servir una página local y verificar una recuperación. Los ocho niveles cuentan con talleres y evaluación. Los dos últimos te piden resolver fallos y reconstruir un servicio entre dos máquinas. Los niveles tienen distinta dificultad. El porcentaje no mide horas ni certifica dominio.
 
 ## Cómo comprobar tu progreso
 
@@ -64,9 +64,22 @@ Prueba de salida · `bash lab/evaluar.sh 4`
 
 Prueba de salida · `bash lab/evaluar.sh 5`
 
-## Lo que queda por desarrollar
+## 6 · Resolución de incidencias
 
-- Nivel 6 · Diagnosticar incidencias combinadas y confirmar la resolución.
-- Nivel 7 · Entregar infraestructura reproducible con varias máquinas.
+[Clase 12 · Registros](../clases/12.md) · [Clase 13 · Permisos](../clases/13.md)
 
-La [clase 18](../clases/18.md) es el proyecto de cierre de esta edición. Puedes usarla para documentar lo que ya has comprobado.
+- [Taller 13 · La página equivocada](13.md)
+- [Taller 14 · El informe que nunca se publicó](14.md)
+
+Prueba de salida · `bash lab/evaluar.sh 6`
+
+## 7 · Infraestructura reproducible
+
+[Clase 18 · Informe del servidor](../clases/18.md) · [Acta de entrega](../PROYECTO.md)
+
+- [Taller 15 · Dos máquinas y un mensaje](15.md)
+- [Taller 16 · Entrega, avería y recuperación](16.md)
+
+Prueba de salida · `bash lab/evaluar.sh 7`
+
+[Cerrar el proyecto y verificar las evidencias](../PROYECTO.md)

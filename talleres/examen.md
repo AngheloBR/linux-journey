@@ -231,3 +231,79 @@ Elige una opción antes de abrir cada solución. Apunta tus aciertos y explica l
 **a)** Conserva la posibilidad de volver atrás y verifica tanto la integridad como la versión solicitada.
 
 </details>
+
+## Nivel 6
+
+### El servidor devuelve HTTP 200 con la frase de ayer. ¿Qué comprobarías primero?
+
+- a) La memoria swap
+- b) El directorio servido y el archivo solicitado
+- c) La contraseña de la cuenta
+
+<details><summary>Ver explicación</summary>
+
+**b)** Una respuesta válida puede proceder de otra versión. Contrasta la ruta con el archivo esperado.
+
+</details>
+
+### Ya lees la entrada de una copia pero la carpeta de destino pertenece a tu cuenta y tiene modo 500. ¿Qué falta para crear el informe?
+
+- a) Escritura para el dueño del directorio
+- b) Lectura para todo el mundo
+- c) Permiso de ejecución en la nota
+
+<details><summary>Ver explicación</summary>
+
+**a)** 500 da lectura y recorrido. En el caso del taller, 700 añade escritura al dueño.
+
+</details>
+
+### El primer error de una tarea cambió al corregir la entrada. ¿Cuándo cerrarías la incidencia?
+
+- a) En cuanto desaparezca el primer mensaje
+- b) Cuando se pueda abrir la terminal
+- c) Después de repetir la tarea y verificar el resultado
+
+<details><summary>Ver explicación</summary>
+
+**c)** Una tarea puede fallar por más de una causa. Comprueba su efecto final.
+
+</details>
+
+## Nivel 7
+
+### Desde Lector, ¿cómo pides la página de Aula en dos VM separadas?
+
+- a) Con el retorno local de Lector
+- b) Con el nombre del archivo en la laptop
+- c) Con la dirección de laboratorio de Aula y el puerto de la prueba
+
+<details><summary>Ver explicación</summary>
+
+**c)** El retorno local de Lector solo alcanza a Lector. Confirma también la petición en el registro de Aula.
+
+</details>
+
+### ¿Qué evidencia confirma mejor la recuperación después del cambio?
+
+- a) Lector recibe el mensaje esperado desde Aula
+- b) La reserva existe
+- c) El servidor tiene un proceso en ejecución
+
+<details><summary>Ver explicación</summary>
+
+**a)** Comprobar desde el cliente pone a prueba el trayecto y el contenido.
+
+</details>
+
+### La reserva está fuera del directorio publicado pero en el mismo disco. ¿Qué falta cubrir?
+
+- a) El nombre del servidor
+- b) La pérdida de la máquina completa
+- c) La longitud del mensaje
+
+<details><summary>Ver explicación</summary>
+
+**b)** Para esa pérdida necesitas una copia independiente y una prueba de recuperación.
+
+</details>
