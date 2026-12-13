@@ -1,8 +1,8 @@
-# Mitad de ruta · Cuatro niveles de ocho
+# Ruta práctica · Seis niveles de ocho
 
 [Mapa general](../README.md) · [Evaluación desde la terminal](../lab/evaluar.sh)
 
-La meta de esta etapa es poder instalar una VM, trabajar con archivos, interpretar un cambio del sistema y explicar una petición local. El 50 % cuenta niveles con talleres y evaluación. Los niveles tienen distinta dificultad. El porcentaje no mide horas ni certifica dominio.
+La meta de esta etapa es poder instalar una VM, trabajar con archivos, interpretar un cambio del sistema, servir una página local y verificar una recuperación. El 75 % cuenta niveles con talleres y evaluación. Los niveles tienen distinta dificultad. El porcentaje no mide horas ni certifica dominio.
 
 ## Cómo comprobar tu progreso
 
@@ -46,15 +46,27 @@ Prueba de salida · `bash lab/evaluar.sh 2`
 
 Prueba de salida · `bash lab/evaluar.sh 3`
 
-## Segunda mitad pendiente de profundización
+## 4 · Servicios y almacenamiento
 
-Las clases existentes ofrecen una introducción a estas áreas. Faltan los talleres y evaluaciones equivalentes de cada nivel.
+[Clase 11](../clases/11.md) · [Clase 12](../clases/12.md)
 
-| Nivel | Destino | Prueba prevista |
-|---|---|---|
-| 4 | Servicios y almacenamiento | Administrar un servicio persistente y su volumen de datos |
-| 5 | Seguridad y mantenimiento | Revisar acceso, actualizaciones y recuperación |
-| 6 | Incidencias | Diagnosticar fallos combinados y confirmar su resolución |
-| 7 | Infraestructura | Entregar un laboratorio reproducible con varias máquinas |
+- [Taller 09 · De una ventana a un servicio](09.md)
+- [Taller 10 · ¿Cuánto ocupa tu página?](10.md)
 
-[Continuar con la clase 11](../clases/11.md) · [Consultar las fuentes](../FUENTES.md)
+Prueba de salida · `bash lab/evaluar.sh 4`
+
+## 5 · Seguridad y mantenimiento
+
+[Clase 13](../clases/13.md) · [Clase 14](../clases/14.md) · [Clase 15](../clases/15.md) · [Clase 16](../clases/16.md) · [Clase 17](../clases/17.md)
+
+- [Taller 11 · El turno de mantenimiento](11.md)
+- [Taller 12 · Recupera la versión correcta](12.md)
+
+Prueba de salida · `bash lab/evaluar.sh 5`
+
+## Lo que queda por desarrollar
+
+- Nivel 6 · Diagnosticar incidencias combinadas y confirmar la resolución.
+- Nivel 7 · Entregar infraestructura reproducible con varias máquinas.
+
+La [clase 18](../clases/18.md) es el proyecto de cierre de esta edición. Puedes usarla para documentar lo que ya has comprobado.

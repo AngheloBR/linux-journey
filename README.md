@@ -8,9 +8,9 @@
 
 Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Empieza con una cuenta normal. Si solo tienes una laptop, una máquina virtual es suficiente. [La guía de preparación](PREPARAR.md) te acompaña desde la primera sesión.
 
-## Ruta práctica · Niveles 0 a 3
+## Ruta práctica · Niveles 0 a 5
 
-**[Abrir los ocho talleres](talleres/README.md)** · [Evaluaciones en español](talleres/examen.md) · [Registrar avances](talleres/progreso.md)
+**[Abrir los doce talleres](talleres/README.md)** · [Evaluaciones en español](talleres/examen.md) · [Registrar avances](talleres/progreso.md)
 
 | Después de | Laboratorio | Segunda prueba |
 |---|---|---|
@@ -18,8 +18,10 @@ Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Em
 | Clase 05 | [Enlaces e inodos](talleres/03.md) | [Separar errores de resultados](talleres/04.md) |
 | Clase 08 | [Comparar planes de APT](talleres/05.md) | [Investigar un servicio fallido](talleres/06.md) |
 | Clase 10 | [Elegir la ruta más específica](talleres/07.md) | [Servir una página en la VM](talleres/08.md) |
+| Clase 12 | [Servicio de usuario](talleres/09.md) | [Espacio y volumen de datos](talleres/10.md) |
+| Clase 17 | [Revisión antes de actualizar](talleres/11.md) | [Restauración verificada](talleres/12.md) |
 
-Si ya descargaste la rama masterclass, abre la carpeta principal y prueba `bash lab/evaluar.sh 0`. Para los siguientes niveles cambia el 0 por 1, 2 o 3.
+Si ya descargaste la rama `main`, abre la carpeta principal y prueba `bash lab/evaluar.sh 0`. Para los siguientes niveles cambia el 0 por 1, 2, 3, 4 o 5.
 
 ## Cómo estudiar
 

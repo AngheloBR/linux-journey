@@ -20,3 +20,9 @@ Los ejemplos se escribieron para esta edición. Para resolver diferencias, consu
 - [Enlaces con ln](https://manpages.debian.org/trixie/coreutils/ln.1.en.html) y [estados de salida de GNU grep](https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html)
 - [Unidades temporales con systemd-run](https://manpages.debian.org/trixie/systemd/systemd-run.1.en.html)
 - [Rutas con ip route](https://manpages.debian.org/trixie/iproute2/ip-route.8.en.html) y [servidor HTTP de prueba](https://docs.python.org/3/library/http.server.html)
+
+## Para los talleres de los niveles 4 y 5
+
+- [Administración de unidades con systemctl](https://manpages.debian.org/trixie/systemd/systemctl.1.en.html) · [Entorno de ejecución](https://manpages.debian.org/trixie/systemd/systemd.exec.5.en.html)
+- [GNU du y tamaño aparente](https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html) · `man findmnt`
+- [Simulaciones con APT](https://manpages.debian.org/trixie/apt/apt-get.8.en.html) · [Comprobación de huellas con SHA256](https://manpages.debian.org/trixie/coreutils/sha256sum.1.en.html)

@@ -155,3 +155,79 @@ Elige una opción antes de abrir cada solución. Apunta tus aciertos y explica l
 **b)** Cada máquina tiene su propio retorno local.
 
 </details>
+
+## Nivel 4
+
+### El servicio está habilitado pero lo acabas de detener. ¿Qué esperas ahora?
+
+- a) Puede seguir habilitado e inactivo
+- b) Se borró su archivo
+- c) Responderá siempre con 200
+
+<details><summary>Ver explicación</summary>
+
+**a)** Habilitar prepara un inicio futuro. El estado actual y la respuesta HTTP se comprueban por separado.
+
+</details>
+
+### La web responde con 200 pero enseña la versión antigua. ¿Qué compruebas primero?
+
+- a) El tamaño de la memoria swap
+- b) La carpeta servida y el contenido de index.html
+- c) La contraseña del usuario
+
+<details><summary>Ver explicación</summary>
+
+**b)** Una respuesta HTTP correcta puede entregar datos distintos de los previstos.
+
+</details>
+
+### Quedan gigabytes libres y df -i indica 100 % de uso en ese montaje. ¿Qué investigas?
+
+- a) El color de la terminal
+- b) El estado de DNS
+- c) La cantidad de archivos pequeños y los inodos
+
+<details><summary>Ver explicación</summary>
+
+**c)** En un sistema con inodos limitados pueden agotarse antes que los bloques de datos.
+
+</details>
+
+## Nivel 5
+
+### La carpeta es 700 y la nota 640. ¿Puede otra cuenta ordinaria del grupo atravesar esa carpeta sin permisos adicionales?
+
+- a) Sí, porque el archivo tiene lectura de grupo
+- b) No, le falta acceso de recorrido al directorio
+- c) Sí, si conoce el nombre
+
+<details><summary>Ver explicación</summary>
+
+**b)** El acceso por una ruta requiere poder atravesar cada directorio.
+
+</details>
+
+### La simulación de APT no propone cambios y desconoces la antigüedad del catálogo. ¿Qué registras?
+
+- a) Todo está actualizado con certeza
+- b) El sistema se actualizó solo
+- c) El plan local está vacío y queda revisar la vigencia del catálogo
+
+<details><summary>Ver explicación</summary>
+
+**c)** La simulación usa información local y no aplica actualizaciones.
+
+</details>
+
+### Recuperaste un archivo de ayer mientras el sitio actual sigue en uso. ¿Qué haces antes de reemplazarlo?
+
+- a) Verifico la copia aparte y conservo la versión actual
+- b) Sobrescribo el sitio inmediatamente
+- c) Cambio la referencia para que coincida
+
+<details><summary>Ver explicación</summary>
+
+**a)** Conserva la posibilidad de volver atrás y verifica tanto la integridad como la versión solicitada.
+
+</details>

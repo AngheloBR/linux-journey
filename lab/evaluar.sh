@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Evaluación local. No ejecuta la entrada del alumno ni guarda respuestas.
 set -eu
-if [[ $# != 1 || ! ${1:-} =~ ^[0-3]$ ]]; then
-    echo 'Uso desde la raíz del curso: bash lab/evaluar.sh NIVEL (0, 1, 2 o 3)'
+if [[ $# != 1 || ! ${1:-} =~ ^[0-5]$ ]]; then
+    echo 'Uso desde la raíz del curso: bash lab/evaluar.sh NIVEL (0, 1, 2, 3, 4 o 5)'
     exit 2
 fi
 nivel=$1
@@ -50,6 +50,16 @@ case $nivel in
         pregunta 'Coinciden rutas /0, /16 y /24 en una tabla normal. ¿Qué prefijo tiene prioridad?' /0 /16 /24 c 'El prefijo más largo describe el destino con más precisión en este caso.'
         pregunta 'Una VM responde con HTTP 404. ¿Qué has demostrado?' 'Un servidor HTTP contestó a la petición' 'El proceso estaba apagado' 'El navegador perdió la red' a 'Revisa la ruta solicitada y el contenido servido antes de investigar conectividad.'
         pregunta 'La página solo escucha en 127.0.0.1 de la VM. ¿Dónde la pruebas sin modificar la red?' 'En el móvil' 'Dentro de esa VM' 'En cualquier otra VM' b 'Cada máquina tiene su propio retorno local.'
+        ;;
+    4)
+        pregunta 'El servicio está habilitado pero lo acabas de detener. ¿Qué esperas ahora?' 'Puede seguir habilitado e inactivo' 'Se borró su archivo' 'Responderá siempre con 200' a 'Habilitar prepara un inicio futuro. El estado actual y la respuesta HTTP se comprueban por separado.'
+        pregunta 'La web responde con 200 pero enseña la versión antigua. ¿Qué compruebas primero?' 'El tamaño de la memoria swap' 'La carpeta servida y el contenido de index.html' 'La contraseña del usuario' b 'Una respuesta HTTP correcta puede entregar datos distintos de los previstos.'
+        pregunta 'Quedan gigabytes libres y df -i indica 100 % de uso en ese montaje. ¿Qué investigas?' 'El color de la terminal' 'El estado de DNS' 'La cantidad de archivos pequeños y los inodos' c 'En un sistema con inodos limitados pueden agotarse antes que los bloques de datos.'
+        ;;
+    5)
+        pregunta 'La carpeta es 700 y la nota 640. ¿Puede otra cuenta ordinaria del grupo atravesar esa carpeta sin permisos adicionales?' 'Sí, porque el archivo tiene lectura de grupo' 'No, le falta acceso de recorrido al directorio' 'Sí, si conoce el nombre' b 'El acceso por una ruta requiere poder atravesar cada directorio.'
+        pregunta 'La simulación de APT no propone cambios y desconoces la antigüedad del catálogo. ¿Qué registras?' 'Todo está actualizado con certeza' 'El sistema se actualizó solo' 'El plan local está vacío y queda revisar la vigencia del catálogo' c 'La simulación usa información local y no aplica actualizaciones.'
+        pregunta 'Recuperaste un archivo de ayer mientras el sitio actual sigue en uso. ¿Qué haces antes de reemplazarlo?' 'Verifico la copia aparte y conservo la versión actual' 'Sobrescribo el sitio inmediatamente' 'Cambio la referencia para que coincida' a 'Conserva la posibilidad de volver atrás y verifica tanto la integridad como la versión solicitada.'
         ;;
 esac
 printf '\nNivel %s · %d/3\n' "$nivel" "$puntos"

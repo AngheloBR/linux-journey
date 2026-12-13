@@ -46,7 +46,7 @@ Si una herramienta no aparece, consulta el paquete que la proporciona. La clase 
 Para leer las clases basta GitHub. Para usar los dos programas entra en la página principal de esta rama, elige **Code → Download ZIP**, extrae el archivo y abre una terminal dentro de la carpeta que contiene README.md y lab. Otra opción, si tienes Git, es ejecutar lo siguiente en la VM.
 
 ```sh
-git clone --single-branch --branch masterclass https://github.com/AngheloBR/linux-journey.git linux-journey-2027
+git clone --single-branch --branch main https://github.com/AngheloBR/linux-journey.git linux-journey-2027
 cd linux-journey-2027
 ls
 ```

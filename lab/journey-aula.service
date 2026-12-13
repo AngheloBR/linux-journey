@@ -1,0 +1,10 @@
+[Unit]
+Description=Página local de Linux Journey 2027
+
+[Service]
+Type=exec
+WorkingDirectory=%h/journey-web
+ExecStart=/usr/bin/python3 -m http.server 8765 --bind 127.0.0.1
+
+[Install]
+WantedBy=default.target
