@@ -1,0 +1,15 @@
+# Biblioteca del curso
+
+[← Inicio](README.md)
+
+Los ejemplos se escribieron para esta edición. Para resolver diferencias, consulta primero la documentación de tu versión instalada con `man` y el nombre de la orden. En el visor habitual puedes buscar con /, avanzar con n y salir con q. Para órdenes internas de Bash usa `help cd` o `help printf`.
+
+| Clases | Dónde profundizar |
+|---|---|
+| 01–05 | [Referencia de Debian](https://www.debian.org/doc/manuals/debian-reference/) · [GNU Coreutils](https://www.gnu.org/software/coreutils/manual/coreutils.html) · [Manual de Bash](https://www.gnu.org/software/bash/manual/bash.html) |
+| 06 | [APT en Debian](https://manpages.debian.org/trixie/apt/apt-get.8.en.html) · [dpkg-query](https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html) |
+| 07–08 | [systemctl](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html) · `man ps` |
+| 09–10 | `man ip-route` · `man ss` · `man nsswitch.conf` |
+| 11–12 | `man findmnt` · `man df` · [journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) |
+| 13–15 | `man acl` · [OpenSSH](https://man.openbsd.org/ssh) · [Ubuntu Server y SSH](https://documentation.ubuntu.com/server/how-to/security/openssh-server/) · [Cortafuegos en Ubuntu](https://documentation.ubuntu.com/server/how-to/security/firewalls/) |
+| 16–18 | `man 5 crontab` · `man systemd.timer` · [GNU tar](https://www.gnu.org/software/tar/manual/) |

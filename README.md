@@ -1,19 +1,63 @@
-# Linux Journey · El primer turno de Ana
+# Linux Journey 2027
 
-Ana acaba de entrar en la terminal de un servidor Debian. Le preguntan si Bash está instalado. ¿Cómo lo averiguas sin cambiar nada en la máquina?
+![Linux Journey. Practica en una terminal Debian o Ubuntu y entrega tu primer informe de servidor.](arte/00.svg)
 
-**[Empezar la clase ↓](masterclass/README.md)** · [Práctica interactiva](masterclass/README.md#práctica-interactiva) · [Material anterior](referencia.md)
+**[Empezar por la primera clase](clases/01.md)** · [Preparar mi VM](PREPARAR.md) · [Entrenar con archivos reales](lab/README.md) · [Proyecto final](clases/18.md)
 
-![Cinco pasos desde la carpeta de Ana hasta la raíz. La clase incluye la transcripción.](masterclass/demo.gif)
+¿Por qué puedo ver una carpeta y aun así no puedo entrar? ¿Tengo el programa instalado o solo aparece en el catálogo? En este curso vas a responder preguntas como estas mirando las pruebas que deja tu propio servidor.
 
-| Parada | Tu tarea |
-|---|---|
-| 01 · Orientación | Averiguar en qué carpeta estás y volver a casa |
-| 02 · Identidad | Distinguir el sistema de tu laptop del que corre en una máquina virtual |
-| 03 · Paquetes | Separar lo que conoce APT de lo que tienes instalado |
-| 04 · Simulación | Leer un plan de instalación antes de aceptarlo |
-| 05 · Entrega | Escribir un informe con pruebas y reconocer qué falta por comprobar |
+Elige **Debian** como laboratorio principal o sigue las clases en **Ubuntu**. Empieza con una cuenta normal. Si solo tienes una laptop, una máquina virtual es suficiente. [La guía de preparación](PREPARAR.md) te acompaña desde la primera sesión.
 
-Trabajaremos en **Debian**. También puedes seguir las prácticas en Ubuntu. Si usas Fedora, abre una máquina virtual Debian para los ejercicios de APT. Todo el recorrido inicial se hace con un usuario normal.
+## Cómo estudiar
 
-[English and Spanish course outline](referencia.md) · [AngheloBR](https://github.com/AngheloBR) · MIT
+1. Abre una clase y predice qué va a pasar antes de escribir.
+2. Ejecuta las órdenes una por una. Si tu resultado es distinto, apunta la diferencia.
+3. Resuelve el reto antes de desplegar la explicación. Vuelve otro día e intenta explicarlo sin mirar.
+4. Usa una copia de [la bitácora](ENTREGA.md) para guardar tus propias pruebas.
+
+Los gráficos SVG funcionan también como imágenes fijas. Cada lección incluye una descripción de lo que muestran.
+
+
+### Primeros pasos
+
+- [01 · ¿En qué máquina estoy?](clases/01.md) — La terminal responde por el sistema donde ejecutas la orden.
+- [02 · Aprende a volver a casa](clases/02.md) — Cada barra separa un tramo de la dirección.
+- [03 · Un cuaderno y dos copias](clases/03.md) — Copiar crea otro archivo. Renombrar cambia cómo lo encuentras.
+- [04 · Encuentra una pista](clases/04.md) — Un filtro deja pasar las líneas que cumplen tu condición.
+
+### Administrar una máquina
+
+- [05 · ¿Quién puede entrar?](clases/05.md) — En una carpeta, la x permite atravesar la puerta.
+
+**[Parada práctica · Cuatro pruebas con corrección automática](lab/README.md)**
+- [06 · ¿Está instalado o disponible?](clases/06.md) — Una versión candidata es una propuesta. Comprueba la instalada.
+- [07 · El programa que está vivo](clases/07.md) — Un programa guardado puede dar vida a varios procesos.
+- [08 · ¿Arrancó el servicio?](clases/08.md) — Consulta qué ocurre ahora y después busca la historia.
+
+### Observar el sistema
+
+- [09 · El viaje de un mensaje](clases/09.md) — Para salir de tu red necesitas saber por dónde enviar el mensaje.
+- [10 · Nombres, direcciones y puertos](clases/10.md) — Resolver un nombre y atender una conexión son tareas distintas.
+- [11 · ¿Dónde quedó el espacio?](clases/11.md) — La capacidad del disco y el tamaño de tu carpeta miden cosas distintas.
+- [12 · Reconstruye el turno](clases/12.md) — Ordena la evidencia antes de decidir qué ocurrió.
+
+### Cuidar el acceso y los datos
+
+- [13 · El permiso que faltaba](clases/13.md) — Para llegar al archivo importa cada carpeta de la ruta.
+- [14 · Una visita por SSH](clases/14.md) — Primero identifica la máquina y después demuestra quién eres.
+- [15 · La puerta del laboratorio](clases/15.md) — Para decidir quién debe entrar, define primero qué necesitas.
+- [16 · Una tarea para mañana](clases/16.md) — Un horario indica intención. El registro confirma la ejecución.
+- [17 · Recupera tu cuaderno](clases/17.md) — La prueba de una copia es recuperar y comparar los datos.
+
+### Proyecto de cierre
+
+- [18 · Entrega el servidor](clases/18.md) — Otra persona debe poder repetir tus comprobaciones.
+
+## Para enseñar o repasar
+
+- [Guía de evaluación con preguntas de seguimiento](CLAVES.md)
+- [Manuales y documentación para profundizar](FUENTES.md)
+
+**Edición 2027** · Material educativo en español de [AngheloBR](https://github.com/AngheloBR). La edición identifica el curso. Las salidas, nombres y versiones de ejemplo pueden cambiar según la instalación.
+
+[Licencia MIT](LICENSE)
